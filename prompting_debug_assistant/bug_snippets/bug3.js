@@ -8,4 +8,6 @@ function calculateTotal(prices) {
     return total;
 }
 
-console.log(calculateTotal([10, 20, 30]));
+const prices = [10, 20, 30];
+console.log("Prices:", prices);
+console.log("Total:", calculateTotal(prices));

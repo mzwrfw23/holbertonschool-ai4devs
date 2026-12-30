@@ -1,4 +1,5 @@
 def count_words(words):
+    """Count how many times each word appears."""
     counts = {}
 
     for word in words:
@@ -6,4 +7,7 @@ def count_words(words):
 
     return counts
 
-print(count_words(["apple", "banana", "apple"]))
+
+words = ["apple", "banana", "apple", "orange"]
+result = count_words(words)
+print("Word counts:", result)

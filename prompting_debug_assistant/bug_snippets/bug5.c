@@ -3,8 +3,9 @@
 int main(void) {
     int numbers[3] = {10, 20, 30};
     int total = 0;
+    int i;
 
-    for (int i = 0; i <= 3; i++) {
+    for (i = 0; i <= 3; i++) {
         total += numbers[i]
     }
 
